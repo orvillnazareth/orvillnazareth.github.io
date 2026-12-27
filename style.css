@@ -1,0 +1,322 @@
+
+/* General settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #ffffff;
+    color: #333b45;
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* Navigation */
+
+header {
+    border-bottom: 1px solid #e9ebee;
+    background: #ffffff;
+}
+
+.navbar {
+    max-width: 1050px;
+    margin: auto;
+    padding: 20px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-name {
+    font-size: 17px;
+    font-weight: 600;
+    color: #202b3a;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #68717c;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #1d3980;
+}
+
+
+/* Main layout */
+
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+
+/* Introduction */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 65px;
+
+    align-items: center;
+    padding: 85px 0 90px;
+}
+
+.eyebrow {
+    color: #536c9c;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 55px;
+    line-height: 1.15;
+    color: #202b3a;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #687c9d;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.intro-text p {
+    margin-bottom: 16px;
+}
+
+.intro-text a {
+    color: #294c8b;
+    text-decoration: none;
+}
+
+.intro-text a:hover {
+    text-decoration: underline;
+}
+
+
+/* Profile photograph */
+
+.profile-image {
+    width: 100%;
+    max-width: 320px;
+    justify-self: end;
+}
+
+.profile-image img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+
+/* Social links */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+/* Content sections */
+
+.content-section {
+    padding: 55px 0;
+    border-top: 1px solid #e9ebee;
+}
+
+h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 30px;
+    font-weight: 500;
+    color: #202b3a;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #263b5a;
+    margin-bottom: 5px;
+}
+
+
+/* Research grid */
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px 50px;
+    margin-top: 30px;
+}
+
+.research-item {
+    padding-left: 15px;
+    border-left: 2px solid #dce3ef;
+}
+
+.research-item p {
+    color: #68717c;
+    font-size: 14px;
+}
+
+
+/* Experience */
+
+.experience-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.experience-date {
+    font-size: 13px;
+    color: #788391;
+    padding-top: 2px;
+}
+
+.experience-detail {
+    font-size: 14px;
+    color: #68717c;
+}
+
+
+/* Publications */
+
+.publication {
+    padding: 15px 0;
+    border-bottom: 1px solid #f0f1f3;
+}
+
+.publication p {
+    font-size: 14px;
+}
+
+.more-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.more-link a,
+.contact-link {
+    color: #294c8b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+/* Contact */
+
+.contact-section {
+    padding-bottom: 75px;
+}
+
+.contact-link {
+    display: inline-block;
+    margin-top: 15px;
+}
+
+
+/* Footer */
+
+footer {
+    border-top: 1px solid #e9ebee;
+    max-width: 1050px;
+    margin: auto;
+    padding: 25px;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #89919b;
+    font-size: 12px;
+}
+
+
+/* Mobile responsiveness */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        padding: 18px 20px;
+    }
+
+    .site-name {
+        font-size: 14px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 55px 0;
+    }
+
+    .profile-image {
+        justify-self: start;
+        max-width: 240px;
+        grid-row: 1;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .research-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .experience-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+        margin-bottom: 25px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+}
